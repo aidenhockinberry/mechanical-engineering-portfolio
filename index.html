@@ -111,6 +111,8 @@
             <a href="#projects" class="btn btn-accent">Explore Engineering Builds</a>
             <a href="assets/Aiden_Hockinberry_resume_1.pdf" target="_blank" class="btn btn-outline"
               title="Open Official Resume PDF">📄 Official Resume</a>
+            <button type="button" class="btn btn-outline" onclick="openExportStudioModal()"
+              title="Open Printable PDF Portfolio & QR Studio">🖨️ Export PDF Portfolio</button>
           </div>
         </div>
 
@@ -5072,7 +5074,7 @@
           <div class="form-group">
             <label class="form-label" for="exportBaseUrl">LIVE QR BASE URL</label>
             <input type="text" id="exportBaseUrl" class="form-input"
-              value="https://aidenhockinberry.github.io/mechenical-engineering-portfolio/" placeholder="https://..."
+              value="https://aidenhockinberry.com/" placeholder="https://..."
               oninput="updateQrCodes(this.value)">
             <span
               style="font-size: 0.72rem; color: var(--text-muted); font-family: var(--font-mono); margin-top: 0.25rem;">QR
@@ -5190,7 +5192,7 @@
 
                 <div class="print-cover-sidebar">
                   <div class="print-portrait-frame">
-                    <img src="assets/images/aidenhockinberry.jpg" alt="Aiden Hockinberry" class="print-portrait-img"
+                    <img src="assets/images/aidenhockinberry.jpeg" alt="Aiden Hockinberry" class="print-portrait-img"
                       onerror="if (!this.dataset.tried) { this.dataset.tried = '1'; this.src = 'assets/images/AidenHockinberry.jpeg'; } else { this.src = 'assets/images/p1_img3_491.jpeg'; }">
                   </div>
 
@@ -5272,7 +5274,7 @@
                       <div class="print-thumb-row">
                         <img src="assets/teslaTurbine/1000026285.jpg" alt="Rotor Assembly" class="print-thumb"
                           title="10-Disc Rotor Pack">
-                        <img src="assets/teslaTurbine/1000026286.jpg" alt="Exhaust Ports" class="print-thumb"
+                        <img src="assets/teslaTurbine/1000026279.jpg" alt="Exhaust Ports" class="print-thumb"
                           title="Exhaust Port Geometry">
                         <img src="assets/teslaTurbine/1000026283.jpg" alt="Rotor Disc Detail" class="print-thumb"
                           title="Single Rotor Disc">
@@ -5816,7 +5818,7 @@
   <script src="assets/vendor/STLLoader.js"></script>
 
   <!-- Javascript Logic -->
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 
 </html>

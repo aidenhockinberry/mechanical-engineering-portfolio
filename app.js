@@ -974,7 +974,7 @@ function initExportStudio() {
 
   // Pre-generate QR codes on page load
   const baseUrlInput = document.getElementById('exportBaseUrl');
-  const initialUrl = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.github.io/mechenical-engineering-portfolio/';
+  const initialUrl = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.com/';
   updateQrCodes(initialUrl);
 }
 
@@ -983,7 +983,7 @@ function openExportStudioModal() {
   if (modal) {
     modal.classList.add('open');
     const baseUrlInput = document.getElementById('exportBaseUrl');
-    const url = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.github.io/mechenical-engineering-portfolio/';
+    const url = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.com/';
     updateQrCodes(url);
   }
 }
@@ -1045,7 +1045,7 @@ function togglePrintSheet(sheetId, isChecked) {
 
 function triggerPrintPortfolio() {
   const baseUrlInput = document.getElementById('exportBaseUrl');
-  const url = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.github.io/mechenical-engineering-portfolio/';
+  const url = baseUrlInput ? baseUrlInput.value : 'https://aidenhockinberry.com/';
   updateQrCodes(url);
   showToast('📄 Preparing printable PDF portfolio layout...');
   trackAnalytics('export_portfolio_print');
@@ -1057,7 +1057,7 @@ function triggerPrintPortfolio() {
 
 function updateQrCodes(baseUrl) {
   if (!baseUrl || !baseUrl.trim()) {
-    baseUrl = 'https://aidenhockinberry.github.io/mechenical-engineering-portfolio/';
+    baseUrl = 'https://aidenhockinberry.com/';
   }
   baseUrl = baseUrl.trim();
   const cleanBase = (baseUrl.endsWith('/') || baseUrl.includes('#')) ? baseUrl : baseUrl + '/';
